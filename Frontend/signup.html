@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg">
+  <div class="glass-box fade">
+    <h2>Create Account</h2>
+
+    <input id="name" class="input" placeholder="Full Name" />
+    <input id="email" class="input" placeholder="Email" type="email" />
+    <input id="password" class="input" placeholder="Password" type="password" />
+
+    <button onclick="signup()" class="btn full">Signup</button>
+
+    <p class="link-text">
+      Already have an account? <a href="login.html">Login</a>
+    </p>
+
+    <p id="msg" class="msg"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

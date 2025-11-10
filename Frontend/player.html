@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg">
+
+  <div class="glass-box fade" style="width: 380px;">
+    <h2>🎧 Local Music Player</h2>
+
+    <!-- Song List -->
+    <div id="songs" style="margin-top: 15px;"></div>
+
+    <!-- Audio Player -->
+    <audio id="audio" controls class="audio-player"></audio>
+
+    <!-- Logout -->
+    <button class="btn full danger" onclick="logout()" style="margin-top: 20px">
+      Logout
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+
+  <script>
+    // ✅ Load local songs automatically
+    loadLocalSongFiles();
+  </script>
+
+</body>
+</html>
